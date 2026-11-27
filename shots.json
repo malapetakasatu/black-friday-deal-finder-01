@@ -1,0 +1,26 @@
+[
+  {
+    "name": "1-deals-desktop.jpg",
+    "width": 1280,
+    "height": 800,
+    "description": "Desktop overview showing live deal ticker, market metrics, category filters, and authentic Black Friday deal cards"
+  },
+  {
+    "name": "2-deal-analytics.jpg",
+    "width": 1280,
+    "height": 800,
+    "description": "Comprehensive deal analytics drawer with 90-day SVG price history chart, retailer price parity table, and authenticity audit"
+  },
+  {
+    "name": "3-deal-mobile.jpg",
+    "width": 390,
+    "height": 844,
+    "description": "Responsive mobile layout with sticky header, quick filters, mobile dock, and touch-optimized card layout"
+  },
+  {
+    "name": "4-deals-filtered.jpg",
+    "width": 1280,
+    "height": 800,
+    "description": "Filtered search results showing verified All-Time Low records and discounted hardware deals"
+  }
+]

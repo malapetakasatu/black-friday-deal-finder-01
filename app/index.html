@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DealPulse Black Friday 2026 - Verified authentic tech deals, historical price baselines, and multi-retailer parity crawler.">
+  <title>DealPulse | Black Friday 2026 Verified Price Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Global App Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="brand-wrapper">
+        <div class="brand-logo-icon">⚡</div>
+        <div class="brand-text">
+          <h1>
+            DealPulse
+            <span class="brand-badge">BF 2026</span>
+          </h1>
+        </div>
+      </div>
+
+      <div class="live-pill">
+        <span class="pulse-dot"></span>
+        <span>LIVE VERIFICATION ACTIVE • NOV 27, 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Viewport -->
+  <div class="main-wrapper">
+    <!-- Top Market Overview Stats -->
+    <section id="overview-stats" class="overview-stats" aria-label="Market Intelligence Overview"></section>
+
+    <!-- Interactive Filtering & Sorting Toolbar -->
+    <section class="filter-toolbar" aria-label="Deal Search and Filters">
+      <div class="toolbar-primary-row">
+        <div class="search-container">
+          <span class="search-icon">🔍</span>
+          <input
+            type="text"
+            id="search-input"
+            class="search-input"
+            placeholder="Search deals by name, specs, brand, or store (e.g. OLED, MacBook, Sony)..."
+            autocomplete="off"
+            spellcheck="false"
+          >
+        </div>
+
+        <select id="store-select" class="select-control" aria-label="Filter by Retailer Store"></select>
+
+        <select id="sort-select" class="select-control" aria-label="Sort Deals By">
+          <option value="deal-rating">Sort: DealPulse Rating (Best First)</option>
+          <option value="discount-high">Sort: Highest Discount %</option>
+          <option value="savings-high">Sort: Highest Dollar Savings ($)</option>
+          <option value="price-low">Sort: Lowest Price ($ to $$$)</option>
+          <option value="price-high">Sort: Highest Price ($$$ to $)</option>
+        </select>
+      </div>
+
+      <div class="toolbar-secondary-row">
+        <!-- Category Pills -->
+        <div id="category-pills" class="category-pills" aria-label="Filter by Category"></div>
+
+        <!-- Slider and Signal Filters -->
+        <div class="filter-sliders-group">
+          <label for="discount-slider" class="slider-label">Min Discount:</label>
+          <input
+            type="range"
+            id="discount-slider"
+            class="discount-slider-control"
+            min="0"
+            max="40"
+            step="5"
+            value="0"
+          >
+          <span id="discount-value" class="slider-tag">Any</span>
+
+          <div id="authenticity-filter" class="authenticity-pills" aria-label="Filter by Authenticity Signal">
+            <button type="button" class="signal-pill active" data-signal="ALL">All Signals</button>
+            <button type="button" class="signal-pill" data-signal="ALL_TIME_LOW">★ All-Time Low</button>
+            <button type="button" class="signal-pill" data-signal="GENUINE_DEAL">✓ Genuine</button>
+          </div>
+
+          <button type="button" id="reset-filters-btn" class="btn btn-secondary" title="Reset all search parameters">
+            Reset
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Status Bar -->
+    <div class="results-header">
+      <div id="deal-count" class="deal-count">Loading verified deals...</div>
+    </div>
+
+    <!-- Deal Cards Grid -->
+    <main id="deals-grid" class="deals-grid" aria-live="polite"></main>
+  </div>
+
+  <!-- Detail & Intelligence Modal Drawer -->
+  <div id="detail-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-backdrop" class="modal-backdrop"></div>
+    <div class="modal-container">
+      <button type="button" id="modal-close-btn" class="modal-close-icon" aria-label="Close intelligence drawer">×</button>
+      <div id="modal-content" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Dock -->
+  <nav class="mobile-nav-dock" aria-label="Mobile Navigation Dock">
+    <button type="button" class="dock-item active" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+      <span class="dock-icon">⚡</span>
+      <span>Top Deals</span>
+    </button>
+    <button type="button" class="dock-item" onclick="document.getElementById('search-input').focus()">
+      <span class="dock-icon">🔍</span>
+      <span>Search</span>
+    </button>
+    <button type="button" class="dock-item" onclick="document.querySelector('.signal-pill[data-signal=ALL_TIME_LOW]').click()">
+      <span class="dock-icon">★</span>
+      <span>Record Lows</span>
+    </button>
+  </nav>
+
+  <!-- ES Modules -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
